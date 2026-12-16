@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 276" width="880" height="276" role="img" aria-label="Stack: languages: Python · C · JavaScript · Rust · Go · SQL · ARM assembly; data: pandas · NumPy · LightGBM · XGBoost; ai: Ollama · Qwen · local LLMs · MCP · agents; infra: Docker · Linux · Oracle Cloud · self-hosted servers; networks: DNS · Mininet · protocols; security: cryptography · AES · Ed25519 · web security; design: HCI · UI/UX · interface patterns · typography; tools: Git · VS Code · Codex · Claude Code">
+<style>.m{font-family:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}.s{font-family:"Helvetica Neue",Helvetica,Inter,Arial,sans-serif}</style>
+<rect width="880" height="276" fill="#080808"/>
+<rect x=".5" y=".5" width="879" height="275" fill="none" stroke="#262626"/>
+<path d="M0 10 V0 H10 M870 0 H880 V10 M0 266 V276 H10 M870 276 H880 V266" fill="none" stroke="#999999"/>
+
+<g transform="translate(0 -46)"><text x="32" y="92" class="m" font-size="10.5" fill="#666666" letter-spacing="2.5">LANGUAGES</text>
+<text x="170" y="92" class="m" font-size="13" fill="#e8e8e8">Python · C · JavaScript · Rust · Go · SQL · ARM assembly</text>
+<text x="32" y="120" class="m" font-size="10.5" fill="#666666" letter-spacing="2.5">DATA</text>
+<text x="170" y="120" class="m" font-size="13" fill="#e8e8e8">pandas · NumPy · LightGBM · XGBoost</text>
+<text x="32" y="148" class="m" font-size="10.5" fill="#666666" letter-spacing="2.5">AI</text>
+<text x="170" y="148" class="m" font-size="13" fill="#e8e8e8">Ollama · Qwen · local LLMs · MCP · agents</text>
+<text x="32" y="176" class="m" font-size="10.5" fill="#666666" letter-spacing="2.5">INFRA</text>
+<text x="170" y="176" class="m" font-size="13" fill="#e8e8e8">Docker · Linux · Oracle Cloud · self-hosted servers</text>
+<text x="32" y="204" class="m" font-size="10.5" fill="#666666" letter-spacing="2.5">NETWORKS</text>
+<text x="170" y="204" class="m" font-size="13" fill="#e8e8e8">DNS · Mininet · protocols</text>
+<text x="32" y="232" class="m" font-size="10.5" fill="#666666" letter-spacing="2.5">SECURITY</text>
+<text x="170" y="232" class="m" font-size="13" fill="#e8e8e8">cryptography · AES · Ed25519 · web security</text>
+<text x="32" y="260" class="m" font-size="10.5" fill="#666666" letter-spacing="2.5">DESIGN</text>
+<text x="170" y="260" class="m" font-size="13" fill="#e8e8e8">HCI · UI/UX · interface patterns · typography</text>
+<text x="32" y="288" class="m" font-size="10.5" fill="#666666" letter-spacing="2.5">TOOLS</text>
+<text x="170" y="288" class="m" font-size="13" fill="#e8e8e8">Git · VS Code · Codex · Claude Code</text></g>
+</svg>
