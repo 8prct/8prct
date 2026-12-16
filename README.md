@@ -34,27 +34,23 @@ $ whoami
 
 <img src="assets/headers/03-selected-work.svg" width="100%" alt="03 / selected work">
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://github.com/8prct/8control"><img src="assets/work/8control.svg" width="100%" alt="8control — see and manage the environment variables that Claude Code, Codex and MCP servers use"></a></td>
-    <td width="50%"><a href="https://github.com/8prct/decision1-router"><img src="assets/work/d1-router.svg" width="100%" alt="d1-router — sends each Claude Code or Codex turn to the cheapest model that can do the job"></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="assets/work/atm.svg" width="100%" alt="atm-predictive-maintenance (private) — ATM failure prediction within a 30-day window"></td>
-    <td width="50%"><a href="https://github.com/8prct/rovalra-firefox-fork"><img src="assets/work/rovalra.svg" width="100%" alt="rovalra-firefox — Firefox and Zen Browser port of RoValra (archived)"></a></td>
-  </tr>
-</table>
+<p>
+  <a href="https://github.com/8prct/8control"><img src="assets/work/8control.svg" width="49%" alt="8control — see and manage the environment variables that Claude Code, Codex and MCP servers use"></a>
+  <a href="https://github.com/8prct/decision1-router"><img src="assets/work/d1-router.svg" width="49%" alt="d1-router — sends each Claude Code or Codex turn to the cheapest model that can do the job"></a>
+  <img src="assets/work/atm.svg" width="49%" alt="atm-predictive-maintenance (private) — ATM failure prediction within a 30-day window">
+  <a href="https://github.com/8prct/rovalra-firefox-fork"><img src="assets/work/rovalra.svg" width="49%" alt="rovalra-firefox — Firefox and Zen Browser port of RoValra (archived)"></a>
+</p>
 
 <img src="assets/headers/04-experience.svg" width="100%" alt="04 / experience">
 
 <pre>
-  <b>hyosung tns</b>                                                         moscow
+  <b>hyosung tns</b>                                                    moscow, russia
   machine learning intern · predictive maintenance
   ├─ worked on a pipeline that predicts atm failures within a 30-day window
   ├─ ~4–5 gb of operational data: cleaning, preprocessing, feature engineering
   └─ gradient-boosted models (lightgbm, xgboost) for preventive maintenance
 
-  <b>roblox</b>                                                          independent
+  <b>roblox</b>                                                            independent
   digital creator · ugc clothing
   ├─ designed and published ~700 clothing assets
   └─ the catalogue still earns recurring revenue years after release
@@ -74,7 +70,7 @@ $ whoami
   <img src="https://img.shields.io/badge/-ollama-111111?style=for-the-badge&logo=ollama&logoColor=e8e8e8" alt="ollama">
 </p>
 
-```toml
+<pre>
 [languages]   python · c · javascript · rust · go · sql · arm assembly
 [data]        pandas · numpy · lightgbm · xgboost
 [ai]          ollama · qwen · local llms · mcp · agents
@@ -83,7 +79,7 @@ $ whoami
 [security]    cryptography · aes · ed25519 · web security
 [design]      hci · ui/ux · interface patterns · typography
 [tools]       git · vs code · codex · claude code
-```
+</pre>
 
 <img src="assets/headers/06-recent-activity.svg" width="100%" alt="06 / recent activity">
 
