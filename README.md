@@ -2,10 +2,6 @@
   <img src="assets/banner.svg" width="100%" alt="GEONHEE PARK (박건희) — computer science / development / design — KR / RU / UK">
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2800&pause=900&color=8A8A8A&center=true&vCenter=true&width=720&height=28&lines=computer+science+%40+lancaster+university;small+sharp+tools+for+ai+agents;local+llms+%C2%B7+data+%C2%B7+interfaces;korea+%E2%86%92+moscow+%E2%86%92+lancaster" alt="computer science @ lancaster university · small sharp tools for ai agents · local llms, data, interfaces · korea → moscow → lancaster">
-</p>
-
 <br>
 
 <img src="assets/headers/01-about.svg" width="100%" alt="01 / about">
