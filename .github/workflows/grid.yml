@@ -1,0 +1,32 @@
+name: contribution grid
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/grid.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/grid-dark.svg?color_snake=#e8e8e8&color_dots=#121212,#262626,#4a4a4a,#999999,#e8e8e8&color_dot_border=#080808
+            dist/grid-light.svg?color_snake=#080808&color_dots=#ededed,#c8c8c8,#999999,#4a4a4a,#080808&color_dot_border=#ffffff
+
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: "chore: regenerate contribution grid"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
