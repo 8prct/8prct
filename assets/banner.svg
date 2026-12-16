@@ -44,7 +44,6 @@
   <!-- corner labels -->
   <text x="56" y="62" class="mono label">8PRCT ⁄ PROFILE</text>
   <text x="1144" y="62" class="mono label" text-anchor="end">KR — RU — UK</text>
-  <text x="56" y="332" class="mono label dim">54.0104° N · 2.7877° W</text>
   <text x="1144" y="332" class="mono label dim" text-anchor="end">LANCASTER UNIVERSITY — BSC CS — 2028</text>
 
   <!-- name block -->
