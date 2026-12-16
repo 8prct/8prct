@@ -108,26 +108,6 @@ $ git log --author=8prct --oneline
   <img src="https://raw.githubusercontent.com/8prct/8prct/output/grid-dark.svg" width="100%" alt="contribution grid">
 </picture>
 
-<img src="assets/headers/08-setup.svg" width="100%" alt="08 / setup">
-
-<pre>
-  laptop     macbook pro m5 · 24 gb
-  desktop    intel i7-12700kf · rtx 5070 · 32 gb ddr5
-  systems    macos · windows · linux
-  editor     vs code
-  browser    helium
-</pre>
-
-<img src="assets/headers/09-beyond-code.svg" width="100%" alt="09 / beyond code">
-
-<pre>
-  wearing    rick owens · maison margiela · vivienne westwood · erd · chrome hearts · comme des garçons
-  listening  underground hip-hop · korean underground · djing
-  looking    monochrome · cyber sigilism · experimental type · minimal interfaces
-  playing    valorant · tft · league of legends · roblox
-  also       cardistry · watches · pc hardware
-</pre>
-
 <br>
 
-<p align="center"><sub><code>8PRCT — KR / RU / UK — MONOCHROME BY DESIGN</code></sub></p>
+<p align="center"><sub><code>8PRCT — KR / RU / UK</code></sub></p>
