@@ -89,8 +89,13 @@ $ whoami
 
 <!--ACTIVITY:START-->
 <pre>
-$ git log --author=8prct
-  (refreshing…)
+$ git log --author=8prct --oneline
+
+  2026-12-12  push      <a href="https://github.com/8prct/8control">8prct/8control</a>
+  2026-12-12  push      <a href="https://github.com/8prct/rovalra-firefox-fork">8prct/rovalra-firefox-fork</a>
+  2026-12-12  push      <a href="https://github.com/8prct/decision1-router">8prct/decision1-router</a>
+  2026-12-11  publish   <a href="https://github.com/8prct/8control">8prct/8control</a>
+  2026-11-11  publish   <a href="https://github.com/8prct/decision1-router">8prct/decision1-router</a>
 </pre>
 <!--ACTIVITY:END-->
 
