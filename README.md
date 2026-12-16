@@ -29,7 +29,6 @@ $ whoami
               <a href="https://github.com/8prct/decision1-router">d1-router</a>    per-turn model routing for coding agents
   running     local llms (ollama, qwen), quantisation, mcp servers
   studying    networking (dns, mininet) · cryptography (aes, ed25519) · arm assembly
-  long-term   engineering at roblox
 </pre>
 
 <img src="assets/headers/03-selected-work.svg" width="100%" alt="03 / selected work">
