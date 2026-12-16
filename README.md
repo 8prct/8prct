@@ -2,13 +2,13 @@
 
 <br>
 
-<img src="assets/headers/01.svg" width="100%" alt="01 / index">
+<img src="assets/headers/01.svg" width="100%" alt="about">
 
-<img src="assets/panels/index.svg" width="100%" alt="whoami — Geonhee Park (박건희), BSc Computer Science at Lancaster University, class of 2028. Korea → Moscow → Lancaster. Speaks Korean, English, Russian. Building 8control and d1-router; running local LLMs; studying networking, cryptography and ARM assembly.">
+<img src="assets/panels/index.svg" width="100%" alt="About — Geonhee Park (박건희), BSc Computer Science at Lancaster University, class of 2028. Korea → Moscow → Lancaster. Speaks Korean, English, Russian. Building 8control and d1-router; running local LLMs; studying networking, cryptography and ARM assembly.">
 
 <br>
 
-<img src="assets/headers/02.svg" width="100%" alt="02 / selected work">
+<img src="assets/headers/02.svg" width="100%" alt="selected work">
 
 <p>
 <a href="https://github.com/8prct/8control"><img src="assets/work/8control.svg" width="49%" alt="8control — see and manage the environment variables that Claude Code, Codex and MCP servers use"></a>
@@ -19,22 +19,22 @@
 
 <br>
 
-<img src="assets/headers/03.svg" width="100%" alt="03 / experience">
+<img src="assets/headers/03.svg" width="100%" alt="experience">
 
 <img src="assets/panels/experience.svg" width="100%" alt="Experience — Hyosung TNS, Moscow: machine learning intern on ATM predictive maintenance (30-day failure window, ~4–5 GB of data, LightGBM and XGBoost). Roblox, independent: digital creator, ~700 UGC clothing assets.">
 
 <br>
 
-<img src="assets/headers/04.svg" width="100%" alt="04 / stack">
+<img src="assets/headers/04.svg" width="100%" alt="stack">
 
 <img src="assets/panels/stack.svg" width="100%" alt="Stack — Python, C, JavaScript, Rust, Go, SQL, ARM assembly; pandas, NumPy, LightGBM, XGBoost; Ollama, Qwen, MCP; Docker, Linux, Oracle Cloud; DNS, Mininet; AES, Ed25519; HCI, UI/UX; Git, VS Code, Codex, Claude Code.">
 
 <br>
 
-<img src="assets/headers/05.svg" width="100%" alt="05 / activity">
+<img src="assets/headers/05.svg" width="100%" alt="activity">
 
 <img src="assets/panels/activity.svg" width="100%" alt="Contributions over the last 12 months, streaks, and recent public activity — updated automatically.">
 
 <br>
 
-<p align="center"><sub><code>8PRCT — KR / RU / UK</code></sub></p>
+<p align="center"><sub>888</sub></p>

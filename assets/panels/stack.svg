@@ -1,23 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 276" width="880" height="276" role="img" aria-label="Stack: languages: Python · C · JavaScript · Rust · Go · SQL · ARM assembly; data: pandas · NumPy · LightGBM · XGBoost; ai: Ollama · Qwen · local LLMs · MCP · agents; infra: Docker · Linux · Oracle Cloud · self-hosted servers; networks: DNS · Mininet · protocols; security: cryptography · AES · Ed25519 · web security; design: HCI · UI/UX · interface patterns · typography; tools: Git · VS Code · Codex · Claude Code">
-<style>.m{font-family:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}.s{font-family:"Helvetica Neue",Helvetica,Inter,Arial,sans-serif}</style>
-<rect width="880" height="276" fill="#080808"/>
-<rect x=".5" y=".5" width="879" height="275" fill="none" stroke="#262626"/>
-<path d="M0 10 V0 H10 M870 0 H880 V10 M0 266 V276 H10 M870 276 H880 V266" fill="none" stroke="#999999"/>
-
-<g transform="translate(0 -46)"><text x="32" y="92" class="m" font-size="10.5" fill="#666666" letter-spacing="2.5">LANGUAGES</text>
-<text x="170" y="92" class="m" font-size="13" fill="#e8e8e8">Python · C · JavaScript · Rust · Go · SQL · ARM assembly</text>
-<text x="32" y="120" class="m" font-size="10.5" fill="#666666" letter-spacing="2.5">DATA</text>
-<text x="170" y="120" class="m" font-size="13" fill="#e8e8e8">pandas · NumPy · LightGBM · XGBoost</text>
-<text x="32" y="148" class="m" font-size="10.5" fill="#666666" letter-spacing="2.5">AI</text>
-<text x="170" y="148" class="m" font-size="13" fill="#e8e8e8">Ollama · Qwen · local LLMs · MCP · agents</text>
-<text x="32" y="176" class="m" font-size="10.5" fill="#666666" letter-spacing="2.5">INFRA</text>
-<text x="170" y="176" class="m" font-size="13" fill="#e8e8e8">Docker · Linux · Oracle Cloud · self-hosted servers</text>
-<text x="32" y="204" class="m" font-size="10.5" fill="#666666" letter-spacing="2.5">NETWORKS</text>
-<text x="170" y="204" class="m" font-size="13" fill="#e8e8e8">DNS · Mininet · protocols</text>
-<text x="32" y="232" class="m" font-size="10.5" fill="#666666" letter-spacing="2.5">SECURITY</text>
-<text x="170" y="232" class="m" font-size="13" fill="#e8e8e8">cryptography · AES · Ed25519 · web security</text>
-<text x="32" y="260" class="m" font-size="10.5" fill="#666666" letter-spacing="2.5">DESIGN</text>
-<text x="170" y="260" class="m" font-size="13" fill="#e8e8e8">HCI · UI/UX · interface patterns · typography</text>
-<text x="32" y="288" class="m" font-size="10.5" fill="#666666" letter-spacing="2.5">TOOLS</text>
-<text x="170" y="288" class="m" font-size="13" fill="#e8e8e8">Git · VS Code · Codex · Claude Code</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 302" width="880" height="302" role="img" aria-label="Stack: Languages: Python, C, JavaScript, Rust, Go, SQL, ARM assembly; Data: pandas, NumPy, LightGBM, XGBoost; AI: Ollama, Qwen, local LLMs, MCP, agents; Infra: Docker, Linux, Oracle Cloud, self-hosted servers; Networks: DNS, Mininet, protocols; Security: Cryptography, AES, Ed25519, web security; Design: HCI, UI/UX, interface patterns, typography; Tools: Git, VS Code, Codex, Claude Code">
+<style>.s{font-family:"Helvetica Neue",Helvetica,Inter,"Segoe UI",Arial,sans-serif}.m{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}</style>
+<defs>
+  <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#151515"/><stop offset="1" stop-color="#0e0e0e"/>
+  </linearGradient>
+  
+</defs>
+<rect x=".5" y=".5" width="879" height="301" rx="18" fill="url(#sheen)" stroke="#1e1e1e"/>
+<text x="36" y="54" class="s" font-size="13" fill="#7c7c7c">Languages</text>
+<text x="168" y="54" class="s" font-size="14" xml:space="preserve"><tspan fill="#ececec">Python, C, JavaScript, Rust, Go, SQL, ARM assembly</tspan></text>
+<text x="36" y="84" class="s" font-size="13" fill="#7c7c7c">Data</text>
+<text x="168" y="84" class="s" font-size="14" xml:space="preserve"><tspan fill="#ececec">pandas, NumPy, LightGBM, XGBoost</tspan></text>
+<text x="36" y="114" class="s" font-size="13" fill="#7c7c7c">AI</text>
+<text x="168" y="114" class="s" font-size="14" xml:space="preserve"><tspan fill="#ececec">Ollama, Qwen, local LLMs, MCP, agents</tspan></text>
+<text x="36" y="144" class="s" font-size="13" fill="#7c7c7c">Infra</text>
+<text x="168" y="144" class="s" font-size="14" xml:space="preserve"><tspan fill="#ececec">Docker, Linux, Oracle Cloud, self-hosted servers</tspan></text>
+<text x="36" y="174" class="s" font-size="13" fill="#7c7c7c">Networks</text>
+<text x="168" y="174" class="s" font-size="14" xml:space="preserve"><tspan fill="#ececec">DNS, Mininet, protocols</tspan></text>
+<text x="36" y="204" class="s" font-size="13" fill="#7c7c7c">Security</text>
+<text x="168" y="204" class="s" font-size="14" xml:space="preserve"><tspan fill="#ececec">Cryptography, AES, Ed25519, web security</tspan></text>
+<text x="36" y="234" class="s" font-size="13" fill="#7c7c7c">Design</text>
+<text x="168" y="234" class="s" font-size="14" xml:space="preserve"><tspan fill="#ececec">HCI, UI/UX, interface patterns, typography</tspan></text>
+<text x="36" y="264" class="s" font-size="13" fill="#7c7c7c">Tools</text>
+<text x="168" y="264" class="s" font-size="14" xml:space="preserve"><tspan fill="#ececec">Git, VS Code, Codex, Claude Code</tspan></text>
 </svg>

@@ -1,99 +1,98 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 410" width="880" height="410" role="img" aria-label="257 contributions in the last year; current streak 1 days; 2026-12-12 push 8prct/8control; 2026-12-12 push 8prct/rovalra-firefox-fork; 2026-12-12 push 8prct/decision1-router; 2026-12-11 publish 8prct/8control; 2026-11-11 publish 8prct/decision1-router">
-<style>.m{font-family:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace}.s{font-family:"Helvetica Neue",Helvetica,Inter,Arial,sans-serif}</style>
-<rect width="880" height="410" fill="#080808"/>
-<rect x=".5" y=".5" width="879" height="409" fill="none" stroke="#262626"/>
-<path d="M0 10 V0 H10 M870 0 H880 V10 M0 400 V410 H10 M870 410 H880 V400" fill="none" stroke="#999999"/>
-<text x="32" y="40" class="m" font-size="10.5" fill="#666666" letter-spacing="2.5">ACTIVITY</text><text x="848" y="40" class="m" font-size="10.5" fill="#666666" letter-spacing="2.5" text-anchor="end">LAST 12 MONTHS</text><line x1="32" y1="56" x2="848" y2="56" stroke="#262626"/>
-<text x="32" y="98" class="s" font-size="34" fill="#e8e8e8" font-weight="700" letter-spacing="-1">257</text>
-<text x="32" y="118" class="m" font-size="10" fill="#666666" letter-spacing="2">CONTRIBUTIONS · 12 MO</text>
-<line x1="220.0" y1="68" x2="220.0" y2="116" stroke="#262626"/>
-<text x="236" y="98" class="s" font-size="34" fill="#e8e8e8" font-weight="700" letter-spacing="-1">1d</text>
-<text x="236" y="118" class="m" font-size="10" fill="#666666" letter-spacing="2">CURRENT STREAK</text>
-<line x1="424.0" y1="68" x2="424.0" y2="116" stroke="#262626"/>
-<text x="440" y="98" class="s" font-size="34" fill="#e8e8e8" font-weight="700" letter-spacing="-1">3d</text>
-<text x="440" y="118" class="m" font-size="10" fill="#666666" letter-spacing="2">LONGEST STREAK</text>
-<line x1="628.0" y1="68" x2="628.0" y2="116" stroke="#262626"/>
-<text x="644" y="98" class="s" font-size="34" fill="#e8e8e8" font-weight="700" letter-spacing="-1">4</text>
-<text x="644" y="118" class="m" font-size="10" fill="#666666" letter-spacing="2">PUBLIC REPOS</text>
-<rect x="32.0" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="47.4" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="62.8" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="78.2" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="93.6" y="199" width="11.4" height="15" fill="#5e5e5e"/>
-<rect x="109.0" y="189" width="11.4" height="25" fill="#5e5e5e"/>
-<rect x="124.4" y="200" width="11.4" height="14" fill="#5e5e5e"/>
-<rect x="139.8" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="155.2" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="170.6" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="186.0" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="201.4" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="216.8" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="232.2" y="211" width="11.4" height="3" fill="#5e5e5e"/>
-<rect x="247.5" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="262.9" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="278.3" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="293.7" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="309.1" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="324.5" y="211" width="11.4" height="3" fill="#5e5e5e"/>
-<rect x="339.9" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="355.3" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="370.7" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="386.1" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="401.5" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="416.9" y="205" width="11.4" height="9" fill="#5e5e5e"/>
-<rect x="432.3" y="211" width="11.4" height="3" fill="#5e5e5e"/>
-<rect x="447.7" y="211" width="11.4" height="3" fill="#5e5e5e"/>
-<rect x="463.1" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="478.5" y="211" width="11.4" height="3" fill="#5e5e5e"/>
-<rect x="493.9" y="170" width="11.4" height="44" fill="#999999"/>
-<rect x="509.3" y="195" width="11.4" height="19" fill="#5e5e5e"/>
-<rect x="524.7" y="209" width="11.4" height="5" fill="#5e5e5e"/>
-<rect x="540.1" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="555.5" y="210" width="11.4" height="4" fill="#5e5e5e"/>
-<rect x="570.9" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="586.3" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="601.7" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="617.1" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="632.5" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="647.8" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="663.2" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="678.6" y="211" width="11.4" height="3" fill="#5e5e5e"/>
-<rect x="694.0" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="709.4" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="724.8" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="740.2" y="211" width="11.4" height="3" fill="#5e5e5e"/>
-<rect x="755.6" y="150" width="11.4" height="64" fill="#999999"/>
-<rect x="771.0" y="210" width="11.4" height="4" fill="#5e5e5e"/>
-<rect x="786.4" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="801.8" y="213" width="11.4" height="1" fill="#262626"/>
-<rect x="817.2" y="191" width="11.4" height="23" fill="#5e5e5e"/>
-<rect x="832.6" y="204" width="11.4" height="10" fill="#e8e8e8"/>
-<text x="78" y="232" class="m" font-size="9.5" fill="#666666" letter-spacing="1.5">JAN</text>
-<text x="140" y="232" class="m" font-size="9.5" fill="#666666" letter-spacing="1.5">FEB</text>
-<text x="201" y="232" class="m" font-size="9.5" fill="#666666" letter-spacing="1.5">MAR</text>
-<text x="278" y="232" class="m" font-size="9.5" fill="#666666" letter-spacing="1.5">APR</text>
-<text x="340" y="232" class="m" font-size="9.5" fill="#666666" letter-spacing="1.5">MAY</text>
-<text x="417" y="232" class="m" font-size="9.5" fill="#666666" letter-spacing="1.5">JUN</text>
-<text x="478" y="232" class="m" font-size="9.5" fill="#666666" letter-spacing="1.5">JUL</text>
-<text x="540" y="232" class="m" font-size="9.5" fill="#666666" letter-spacing="1.5">AUG</text>
-<text x="617" y="232" class="m" font-size="9.5" fill="#666666" letter-spacing="1.5">SEP</text>
-<text x="679" y="232" class="m" font-size="9.5" fill="#666666" letter-spacing="1.5">OCT</text>
-<text x="740" y="232" class="m" font-size="9.5" fill="#666666" letter-spacing="1.5">NOV</text>
-<line x1="32" y1="244" x2="848" y2="244" stroke="#262626"/>
-<text x="32" y="270" class="m" font-size="10.5" fill="#666666" letter-spacing="2.5">RECENT</text>
-<text x="170" y="270" class="m" font-size="13" fill="#666666">2026-12-12</text>
-<text x="282" y="270" class="m" font-size="10.5" fill="#999999" letter-spacing="2">PUSH</text>
-<text x="402" y="270" class="m" font-size="13" fill="#e8e8e8">8prct/8control</text>
-<text x="170" y="296" class="m" font-size="13" fill="#666666">2026-12-12</text>
-<text x="282" y="296" class="m" font-size="10.5" fill="#999999" letter-spacing="2">PUSH</text>
-<text x="402" y="296" class="m" font-size="13" fill="#e8e8e8">8prct/rovalra-firefox-fork</text>
-<text x="170" y="322" class="m" font-size="13" fill="#666666">2026-12-12</text>
-<text x="282" y="322" class="m" font-size="10.5" fill="#999999" letter-spacing="2">PUSH</text>
-<text x="402" y="322" class="m" font-size="13" fill="#e8e8e8">8prct/decision1-router</text>
-<text x="170" y="348" class="m" font-size="13" fill="#666666">2026-12-11</text>
-<text x="282" y="348" class="m" font-size="10.5" fill="#999999" letter-spacing="2">PUBLISH</text>
-<text x="402" y="348" class="m" font-size="13" fill="#e8e8e8">8prct/8control</text>
-<text x="170" y="374" class="m" font-size="13" fill="#666666">2026-11-11</text>
-<text x="282" y="374" class="m" font-size="10.5" fill="#999999" letter-spacing="2">PUBLISH</text>
-<text x="402" y="374" class="m" font-size="13" fill="#e8e8e8">8prct/decision1-router</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 410" width="880" height="410" role="img" aria-label="257 contributions in the last year; current streak 1 days; 2026-12-12 pushed to 8prct/8control; 2026-12-12 pushed to 8prct/rovalra-firefox-fork; 2026-12-12 pushed to 8prct/decision1-router; 2026-12-11 published 8prct/8control; 2026-11-11 published 8prct/decision1-router">
+<style>.s{font-family:"Helvetica Neue",Helvetica,Inter,"Segoe UI",Arial,sans-serif}.m{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}</style>
+<defs>
+  <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#151515"/><stop offset="1" stop-color="#0e0e0e"/>
+  </linearGradient>
+  
+</defs>
+<rect x=".5" y=".5" width="879" height="409" rx="18" fill="url(#sheen)" stroke="#1e1e1e"/>
+<text x="36" y="78" class="s" font-size="36" fill="#ececec" font-weight="300" letter-spacing="-1">257</text>
+<text x="36" y="102" class="s" font-size="12.5" fill="#7c7c7c">contributions this year</text>
+<text x="238" y="78" class="s" font-size="36" fill="#ececec" font-weight="300" letter-spacing="-1">1</text>
+<text x="238" y="102" class="s" font-size="12.5" fill="#7c7c7c">day current streak</text>
+<text x="440" y="78" class="s" font-size="36" fill="#ececec" font-weight="300" letter-spacing="-1">3</text>
+<text x="440" y="102" class="s" font-size="12.5" fill="#7c7c7c">day longest streak</text>
+<text x="642" y="78" class="s" font-size="36" fill="#ececec" font-weight="300" letter-spacing="-1">4</text>
+<text x="642" y="102" class="s" font-size="12.5" fill="#7c7c7c">public repositories</text>
+<rect x="37.0" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="52.2" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="67.5" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="82.7" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="98.0" y="188" width="10.2" height="14" rx="2" fill="#4c4c4c"/>
+<rect x="113.2" y="179" width="10.2" height="23" rx="2" fill="#4c4c4c"/>
+<rect x="128.5" y="189" width="10.2" height="13" rx="2" fill="#4c4c4c"/>
+<rect x="143.7" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="159.0" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="174.2" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="189.5" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="204.7" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="219.9" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="235.2" y="198" width="10.2" height="4" rx="2" fill="#4c4c4c"/>
+<rect x="250.4" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="265.7" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="280.9" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="296.2" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="311.4" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="326.7" y="198" width="10.2" height="4" rx="2" fill="#4c4c4c"/>
+<rect x="341.9" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="357.2" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="372.4" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="387.6" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="402.9" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="418.1" y="194" width="10.2" height="8" rx="2" fill="#4c4c4c"/>
+<rect x="433.4" y="198" width="10.2" height="4" rx="2" fill="#4c4c4c"/>
+<rect x="448.6" y="198" width="10.2" height="4" rx="2" fill="#4c4c4c"/>
+<rect x="463.9" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="479.1" y="198" width="10.2" height="4" rx="2" fill="#4c4c4c"/>
+<rect x="494.4" y="161" width="10.2" height="41" rx="2" fill="#8a8a8a"/>
+<rect x="509.6" y="184" width="10.2" height="18" rx="2" fill="#4c4c4c"/>
+<rect x="524.8" y="198" width="10.2" height="4" rx="2" fill="#4c4c4c"/>
+<rect x="540.1" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="555.3" y="198" width="10.2" height="4" rx="2" fill="#4c4c4c"/>
+<rect x="570.6" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="585.8" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="601.1" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="616.3" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="631.6" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="646.8" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="662.1" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="677.3" y="198" width="10.2" height="4" rx="2" fill="#4c4c4c"/>
+<rect x="692.5" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="707.8" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="723.0" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="738.3" y="198" width="10.2" height="4" rx="2" fill="#4c4c4c"/>
+<rect x="753.5" y="142" width="10.2" height="60" rx="2" fill="#8a8a8a"/>
+<rect x="768.8" y="198" width="10.2" height="4" rx="2" fill="#4c4c4c"/>
+<rect x="784.0" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="799.3" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
+<rect x="814.5" y="181" width="10.2" height="21" rx="2" fill="#4c4c4c"/>
+<rect x="829.8" y="193" width="10.2" height="9" rx="2" fill="#ececec"/>
+<text x="82" y="222" class="s" font-size="11.5" fill="#7c7c7c">Jan</text>
+<text x="143" y="222" class="s" font-size="11.5" fill="#7c7c7c">Feb</text>
+<text x="204" y="222" class="s" font-size="11.5" fill="#7c7c7c">Mar</text>
+<text x="280" y="222" class="s" font-size="11.5" fill="#7c7c7c">Apr</text>
+<text x="341" y="222" class="s" font-size="11.5" fill="#7c7c7c">May</text>
+<text x="417" y="222" class="s" font-size="11.5" fill="#7c7c7c">Jun</text>
+<text x="478" y="222" class="s" font-size="11.5" fill="#7c7c7c">Jul</text>
+<text x="539" y="222" class="s" font-size="11.5" fill="#7c7c7c">Aug</text>
+<text x="615" y="222" class="s" font-size="11.5" fill="#7c7c7c">Sep</text>
+<text x="676" y="222" class="s" font-size="11.5" fill="#7c7c7c">Oct</text>
+<text x="737" y="222" class="s" font-size="11.5" fill="#7c7c7c">Nov</text>
+<line x1="36" y1="236" x2="844" y2="236" stroke="#1e1e1e"/>
+<text x="36" y="264" class="s" font-size="13" fill="#7c7c7c">12 Dec</text>
+<text x="126" y="264" class="s" font-size="13.5" fill="#b4b4b4">pushed to</text>
+<text x="236" y="264" class="s" font-size="13.5" fill="#ececec">8prct/8control</text>
+<text x="36" y="292" class="s" font-size="13" fill="#7c7c7c">12 Dec</text>
+<text x="126" y="292" class="s" font-size="13.5" fill="#b4b4b4">pushed to</text>
+<text x="236" y="292" class="s" font-size="13.5" fill="#ececec">8prct/rovalra-firefox-fork</text>
+<text x="36" y="320" class="s" font-size="13" fill="#7c7c7c">12 Dec</text>
+<text x="126" y="320" class="s" font-size="13.5" fill="#b4b4b4">pushed to</text>
+<text x="236" y="320" class="s" font-size="13.5" fill="#ececec">8prct/decision1-router</text>
+<text x="36" y="348" class="s" font-size="13" fill="#7c7c7c">11 Dec</text>
+<text x="126" y="348" class="s" font-size="13.5" fill="#b4b4b4">published</text>
+<text x="236" y="348" class="s" font-size="13.5" fill="#ececec">8prct/8control</text>
+<text x="36" y="376" class="s" font-size="13" fill="#7c7c7c">11 Nov</text>
+<text x="126" y="376" class="s" font-size="13.5" fill="#b4b4b4">published</text>
+<text x="236" y="376" class="s" font-size="13.5" fill="#ececec">8prct/decision1-router</text>
 </svg>
