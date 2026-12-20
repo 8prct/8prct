@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 410" width="880" height="410" role="img" aria-label="278 contributions in the last year; current streak 5 days; 2026-12-12 pushed to 8prct/8control; 2026-12-12 pushed to 8prct/rovalra-firefox-fork; 2026-12-12 pushed to 8prct/decision1-router; 2026-12-11 published 8prct/8control; 2026-11-11 published 8prct/decision1-router">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 410" width="880" height="410" role="img" aria-label="297 contributions in the last year; current streak 5 days; 2026-12-12 pushed to 8prct/8control; 2026-12-12 pushed to 8prct/rovalra-firefox-fork; 2026-12-12 pushed to 8prct/decision1-router; 2026-12-11 published 8prct/8control; 2026-11-11 published 8prct/decision1-router">
 <style>.s{font-family:"Helvetica Neue",Helvetica,Inter,"Segoe UI",Arial,sans-serif}.m{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}</style>
 <defs>
   <linearGradient id="sheen" x1="0" y1="0" x2="0" y2="1">
@@ -7,7 +7,7 @@
   
 </defs>
 <rect x=".5" y=".5" width="879" height="409" rx="18" fill="url(#sheen)" stroke="#1e1e1e"/>
-<text x="36" y="78" class="s" font-size="36" fill="#ececec" font-weight="300" letter-spacing="-1">278</text>
+<text x="36" y="78" class="s" font-size="36" fill="#ececec" font-weight="300" letter-spacing="-1">297</text>
 <text x="36" y="102" class="s" font-size="12.5" fill="#7c7c7c">contributions this year</text>
 <text x="238" y="78" class="s" font-size="36" fill="#ececec" font-weight="300" letter-spacing="-1">5</text>
 <text x="238" y="102" class="s" font-size="12.5" fill="#7c7c7c">day current streak</text>
@@ -66,8 +66,8 @@
 <rect x="768.8" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
 <rect x="784.0" y="198" width="10.2" height="4" rx="2" fill="#1c1c1c"/>
 <rect x="799.3" y="181" width="10.2" height="21" rx="2" fill="#4c4c4c"/>
-<rect x="814.5" y="186" width="10.2" height="16" rx="2" fill="#4c4c4c"/>
-<rect x="829.8" y="190" width="10.2" height="12" rx="2" fill="#ececec"/>
+<rect x="814.5" y="172" width="10.2" height="30" rx="2" fill="#8a8a8a"/>
+<rect x="829.8" y="188" width="10.2" height="14" rx="2" fill="#ececec"/>
 <text x="66" y="222" class="s" font-size="11.5" fill="#7c7c7c">Jan</text>
 <text x="127" y="222" class="s" font-size="11.5" fill="#7c7c7c">Feb</text>
 <text x="188" y="222" class="s" font-size="11.5" fill="#7c7c7c">Mar</text>
